@@ -8,7 +8,7 @@
     "require": {
         "php": "^8.4",
         "aws/aws-sdk-php": "^3.399",
-        "filament/filament": "^4.5",
+        "filament/filament": "^5.12.3",
         "laravel-notification-channels/expo": "^2.1",
         "laravel/ai": "^0.10.2",
         "laravel/boost": "^2.0",

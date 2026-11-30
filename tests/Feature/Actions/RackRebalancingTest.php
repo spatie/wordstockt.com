@@ -7,8 +7,6 @@ use App\Domain\Support\Models\Dictionary;
 use App\Domain\User\Models\User;
 
 it('rebalances a refilled rack so it is not left all vowels', function (): void {
-    mt_srand(12345);
-
     Dictionary::create(['word' => 'CAT', 'language' => 'en']);
 
     $player = User::factory()->create();
@@ -38,6 +36,7 @@ it('rebalances a refilled rack so it is not left all vowels', function (): void 
         'user_id' => $player->id,
         'turn_order' => 1,
         'score' => 0,
+        'has_received_blank' => true,
         'rack_tiles' => [
             ['letter' => 'C', 'points' => 3],
             ['letter' => 'A', 'points' => 1],
@@ -57,6 +56,8 @@ it('rebalances a refilled rack so it is not left all vowels', function (): void 
     ]);
 
     $game = $game->fresh(['players', 'gamePlayers']);
+
+    mt_srand(42);
 
     app(PlayMoveAction::class)->execute($game, $player, [
         ['letter' => 'C', 'x' => 6, 'y' => 7, 'points' => 3, 'is_blank' => false],
