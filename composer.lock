@@ -2440,16 +2440,16 @@
         },
         {
             "name": "kirschbaum-development/eloquent-power-joins",
-            "version": "4.3.3",
+            "version": "4.4.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kirschbaum-development/eloquent-power-joins.git",
-                "reference": "c609dbbe4ad2051b667e937f1ab554067519d64b"
+                "reference": "97a26f306ada019b1f41d89ede48337318e0de7f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kirschbaum-development/eloquent-power-joins/zipball/c609dbbe4ad2051b667e937f1ab554067519d64b",
-                "reference": "c609dbbe4ad2051b667e937f1ab554067519d64b",
+                "url": "https://api.github.com/repos/kirschbaum-development/eloquent-power-joins/zipball/97a26f306ada019b1f41d89ede48337318e0de7f",
+                "reference": "97a26f306ada019b1f41d89ede48337318e0de7f",
                 "shasum": ""
             },
             "require": {
@@ -2497,10 +2497,9 @@
             ],
             "support": {
                 "issues": "https://github.com/kirschbaum-development/eloquent-power-joins/issues",
-                "source": "https://github.com/kirschbaum-development/eloquent-power-joins/tree/4.3.3"
+                "source": "https://github.com/kirschbaum-development/eloquent-power-joins/tree/4.4.1"
             },
-            "time": "2026-07-23T11:41:37+00:00",
-            "published-time": "2026-07-23T11:42:00+00:00"
+            "time": "2026-12-24T11:40:18+00:00"
         },
         {
             "name": "laravel-notification-channels/expo",
